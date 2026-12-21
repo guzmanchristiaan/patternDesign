@@ -1,0 +1,25 @@
+{
+  "name": "patterndesign",
+  "version": "1.0.0",
+  "description": "Ejercicio de refactorización en TypeScript: un `switch` de notificaciones\r (email, SMS y Slack) que se convierte en adaptadores y una función fábrica.",
+  "main": "index.js",
+  "scripts": {
+    "start": "deno run main.ts",
+    "watch": "deno run --watch main.ts",
+    "check": "deno check main.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guzmanchristiaan/patternDesign.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/guzmanchristiaan/patternDesign/issues"
+  },
+  "homepage": "https://github.com/guzmanchristiaan/patternDesign#readme",
+  "devDependencies": {
+    "deno": "^2.9.9"
+  }
+}

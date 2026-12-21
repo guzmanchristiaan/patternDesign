@@ -5,48 +5,54 @@ Ejercicio de refactorización en TypeScript: un `switch` de notificaciones
 
 ## Requisitos
 
-- [Deno](https://deno.com) instalado
+- [Node.js](https://nodejs.org) (incluye `npm`)
 - Un editor, por ejemplo VS Code
 
-## Instalar Deno
+No necesitas instalar Deno globalmente: el proyecto lo trae como dependencia de desarrollo.
 
-**Windows (PowerShell):**
+## Instalación
 
-```powershell
-irm https://deno.land/install.ps1 | iex
-```
-
-**macOS o Linux:**
+Clona el repositorio, entra a la carpeta del proyecto e instala las dependencias:
 
 ```bash
-curl -fsSL https://deno.land/install.sh | sh
+git clone https://github.com/guzmanchristiaan/patternDesign.git
+cd patternDesign
+npm i
 ```
 
-Cierra y abre la terminal, y verifica la instalación:
-
-```bash
-deno --version
-```
+`npm i` descarga Deno en `node_modules/` para que todo el equipo use la misma versión.
 
 ## Ejecutar el ejercicio
 
 Desde la carpeta del proyecto:
 
 ```bash
-deno run notificaciones.ts
+npm start
 ```
+
+Este comando ejecuta `deno run main.ts`.
 
 Para que se vuelva a ejecutar cada vez que guardas:
 
 ```bash
-deno run --watch notificaciones.ts
+npm run watch
 ```
 
 Para revisar los tipos sin ejecutar:
 
 ```bash
-deno check notificaciones.ts
+npm run check
 ```
+
+También puedes usar Deno directamente con `npx`, por ejemplo `npx deno run main.ts`.
+
+## Scripts disponibles
+
+| Comando            | Qué hace                                  |
+| ------------------ | ----------------------------------------- |
+| `npm start`        | Ejecuta `main.ts` con Deno                |
+| `npm run watch`    | Ejecuta `main.ts` y lo vuelve a correr al guardar |
+| `npm run check`    | Revisa los tipos de `main.ts` sin ejecutarlo |
 
 ## Qué se pide
 
