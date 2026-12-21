@@ -24,35 +24,36 @@ npm i
 
 ## Ejecutar el ejercicio
 
-Desde la carpeta del proyecto:
+Desde la carpeta del proyecto, pasa el archivo que quieres ejecutar (por ejemplo `main.ts` o `mainWithPattern.ts`):
 
 ```bash
-npm start
+npm start main.ts
+npm start mainWithPattern.ts
 ```
-
-Este comando ejecuta `deno run main.ts`.
 
 Para que se vuelva a ejecutar cada vez que guardas:
 
 ```bash
-npm run watch
+npm run watch main.ts
+npm run watch mainWithPattern.ts
 ```
 
 Para revisar los tipos sin ejecutar:
 
 ```bash
-npm run check
+npm run check main.ts
+npm run check mainWithPattern.ts
 ```
 
-También puedes usar Deno directamente con `npx`, por ejemplo `npx deno run main.ts`.
+También puedes usar Deno directamente con `npx`, por ejemplo `npx deno run mainWithPattern.ts`.
 
 ## Scripts disponibles
 
-| Comando            | Qué hace                                  |
-| ------------------ | ----------------------------------------- |
-| `npm start`        | Ejecuta `main.ts` con Deno                |
-| `npm run watch`    | Ejecuta `main.ts` y lo vuelve a correr al guardar |
-| `npm run check`    | Revisa los tipos de `main.ts` sin ejecutarlo |
+| Comando                  | Qué hace                                                    |
+| ------------------------ | ----------------------------------------------------------- |
+| `npm start <archivo>`    | Ejecuta `<archivo>` con Deno                                |
+| `npm run watch <archivo>`| Ejecuta `<archivo>` y lo vuelve a correr al guardar         |
+| `npm run check <archivo>`| Revisa los tipos de `<archivo>` sin ejecutarlo              |
 
 ## Qué se pide
 

@@ -4,9 +4,9 @@
   "description": "Ejercicio de refactorización en TypeScript: un `switch` de notificaciones\r (email, SMS y Slack) que se convierte en adaptadores y una función fábrica.",
   "main": "index.js",
   "scripts": {
-    "start": "deno run main.ts",
-    "watch": "deno run --watch main.ts",
-    "check": "deno check main.ts"
+    "start": "deno run",
+    "watch": "deno run --watch",
+    "check": "deno check"
   },
   "repository": {
     "type": "git",
